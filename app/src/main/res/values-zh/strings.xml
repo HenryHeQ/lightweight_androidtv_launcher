@@ -3,7 +3,6 @@
     <string name="app_name">TV Launcher</string>
     <string name="select_apps">选择应用</string>
     <string name="select_apps_max">选择应用（最多 %1$d 个）</string>
-    <string name="selected_badge">%1$d / %2$d</string>
     <string name="filter_all">全部</string>
     <string name="filter_selected">已选</string>
     <string name="filter_shortcuts">快捷方式</string>
@@ -11,12 +10,11 @@
     <string name="done">完成</string>
     <string name="settings">设置</string>
     <string name="shortcuts">快捷方式</string>
-    <string name="about">关于与设置</string>
+    <string name="about">更多设置</string>
     <string name="about_title">设置与关于</string>
     <string name="about_open_github">打开 GitHub</string>
     <string name="about_close">关闭</string>
     <string name="about_message">电视桌面\n版本 %1$s\n\n免费开源。\n许可证：GNU GPL v3.0。\n\n%2$s</string>
-    <string name="github_repo_url">https://github.com/wiiguy/lightweight_androidtv_launcher</string>
     <string name="add_app">添加应用</string>
     <string name="slot_limit_reached">主屏幕已满（最多 %1$d 个应用）。</string>
     <string name="remove_app_title">移除应用？</string>
@@ -50,7 +48,7 @@
     <string name="enable_accessibility_prompt">请在“无障碍服务”中启用“TV Launcher”以拦截 Home 键。</string>
     <string name="suppress_stock_ram">清理系统桌面后台内存</string>
     <string name="suppress_stock_ram_desc">停止占用资源的厂商电视桌面，释放 100MB+ 内存</string>
-    <string name="suppress_stock_ram_confirm">此操作会停止预装电视桌面的后台进程以释放内存，不会影响你自行安装的桌面。可随时在“关于”中关闭。</string>
+    <string name="suppress_stock_ram_confirm">此操作会停止预装电视桌面的后台进程以释放内存，不会影响你自行安装的桌面。可随时在“更多设置”中关闭。</string>
     <string name="enable">启用</string>
     <string name="accessibility_service_description">允许 TV Launcher 检测遥控器的 Home 键并返回本桌面。</string>
 

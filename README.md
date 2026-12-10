@@ -3,7 +3,7 @@
 > 🇨🇳 **中文汉化版说明** — 本仓库是 [wiiguy/lightweight_androidtv_launcher](https://github.com/wiiguy/lightweight_androidtv_launcher) 的**中文汉化分支**。
 >
 > - **感谢原作者 [wiiguy](https://github.com/wiiguy)** 提供这个优秀的轻量级 Android TV 桌面（GPL v3.0 开源）。
-> - **本分支的改动**：仅新增 `app/src/main/res/values-zh/strings.xml`（全部 74 条字符串的简体中文翻译，含壁纸设置）。**未改动任何代码逻辑**。
+> - **本分支的改动**：仅新增 `app/src/main/res/values-zh/strings.xml`（简体中文翻译，含壁纸设置；URL、纯数字格式等无需翻译的字符串由系统回退到英文默认值）。**未改动任何代码逻辑**。
 > - 系统语言为简体中文时，界面自动显示中文；其他语言行为与原版完全一致。
 > - 遵循上游 **GPL v3.0** 许可证开源。
 
